@@ -2,8 +2,8 @@
 
 Anki'den esinlenen, tamamen tarayıcıda çalışan bir flashcard uygulaması. Kullanıcı kendi destelerini ve kartlarını yükler; uygulama **aralıklı tekrar (spaced repetition)** algoritmasıyla her gün hangi kartların çalışılacağını belirler. Sunucu veya hesap gerekmez, veriler **LocalStorage**'da saklanır.
 
-> **Canlı site:** _(Netlify/Vercel linkini buraya ekle)_
-> **GitHub:** _(depo linkini buraya ekle)_
+> **Canlı site:** _(https://spacerepetitionwebsite.netlify.app)_
+> **GitHub:** _(https://github.com/Ousirus/SpaceRepetitionWebsite)_
 
 ## Ekran görüntüleri
 
@@ -99,6 +99,3 @@ Bu projede yapay zeka asistanı **Claude** (Anthropic) kullanıldı. _(Kendi sü
 | Test | Algoritma çıktılarının örnek senaryolarla doğrulanması, tarayıcıda uçtan uca deneme |
 | Dokümantasyon | Bu README taslağı |
 
-## Olası geliştirmeler
-
-Etiketler, kartlara görsel/ses ekleme, deste bazında günlük limit, tekrar takvimi görünümü, bulut senkronizasyonu.
