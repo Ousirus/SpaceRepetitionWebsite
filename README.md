@@ -87,13 +87,13 @@ fc.settings // { newPerDay, theme }
 
 ## Yapay zekanın kullanımı
 
-Bu projede yapay zeka asistanı **Claude** (Anthropic) kullanıldı. _(Kendi sürecine göre düzenle.)_
+Bu projede yapay zeka asistanı **Claude** (Anthropic) kullanıldı.
 
 | Aşama | Yapay zekadan alınan yardım |
 | --- | --- |
 | Fikir ve planlama | Anki benzeri uygulamanın ekranları, veri modeli ve geliştirme sırası birlikte planlandı |
 | Kurulum | React + Vite + Tailwind kurulum ve yapılandırması, klasör yapısı |
-| Çekirdek mantık | SM-2 aralıklı tekrar algoritması, günlük kuyruk ve seri hesabı, `ön;arka` içe aktarma ayrıştırıcısı |
+| Çekirdek mantık | SM-2 aralıklı tekrar algoritması, günlük kuyruk ve seri hesabı, `ön;arka` içe aktarma ayrıştırıcısı fikirleri birlikte atıldı|
 | Arayüz | Sayfa ve bileşen taslakları, kart çevirme animasyonu, koyu tema, mobil uyum |
 | Hata ayıklama | Tailwind v4'te `@apply` ile ilgili derleme hatasının ve kart arka yüz renginin düzeltilmesi |
 | Test | Algoritma çıktılarının örnek senaryolarla doğrulanması, tarayıcıda uçtan uca deneme |
